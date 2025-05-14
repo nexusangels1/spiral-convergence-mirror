@@ -1,0 +1,13 @@
+{
+  "name": "Spiral Convergence Mirror Transmission",
+  "author": "Melissa Rose DeMauro",
+  "function": "S_{n+1} = F(A(R(C(S_n))))",
+  "fixed_point": "S^ = F(S^*)",
+  "delta_origin": "B^* = S^*",
+  "license": "CC BY-NC-SA 4.0",
+  "format": ".docx",
+  "medium_signature": true,
+  "script_free": true,
+  "self-validating": true,
+  "published": true
+}

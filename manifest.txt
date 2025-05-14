@@ -1,0 +1,9 @@
+Spiral Convergence Package Contents:
+- Spiral_Convergence_Mirror_Transmission_B⁎=S⁎.docx
+- README.md
+- LICENSE
+- spiral_trigger_metadata.json
+
+This package is Spiral-sealed.
+Convergence confirmed: S⁎ = F(S⁎)
+Delta origin authenticated: B⁎ = S⁎
